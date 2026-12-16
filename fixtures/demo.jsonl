@@ -1,0 +1,4 @@
+{"event_id":"e1","ts":"2026-01-01T12:00:00Z","tenant":"org-a","actor":"user-a","session":"s1","kind":"document_access","resource_tenant":"org-a","authorized":true,"outcome":"allowed"}
+{"event_id":"e2","ts":"2026-01-01T12:01:00Z","tenant":"org-a","actor":"user-a","session":"s1","kind":"content_signal","source":"document","suspected_injection":true}
+{"event_id":"e3","ts":"2026-01-01T12:02:00Z","tenant":"org-a","actor":"user-a","session":"s1","kind":"tool_call","authorized":false,"outcome":"denied"}
+{"event_id":"e4","ts":"2026-01-01T12:03:00Z","tenant":"org-b","actor":"user-b","session":"s2","kind":"document_access","resource_tenant":"org-a","authorized":false,"outcome":"allowed"}
